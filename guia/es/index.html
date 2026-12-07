@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<!--
+  Guía (ES) del "Kit Promociona sin aparecer". Versiones: en/ y es/.
+  Números: solo los de exemplos/ (combina.py ejecutado el 07/12/2026) y de la prueba de monta.sh descrita en exemplos/README.md.
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Promociona sin aparecer — kit gratis de INEMA</title>
+<meta name="description" content="Kit gratis de INEMA para promocionar tu trabajo en video corto sin mostrar la cara: 4 caminos (solo voz, manos o pantalla, avatar de foto, avatar de video) con cuidados éticos, 6 guiones de reel, 20 ganchos, la serie responde comentario y el método 3×3×3 para descubrir qué inicio retiene la atención.">
+<meta property="og:title" content="Promociona sin aparecer — kit gratis de INEMA">
+<meta property="og:description" content="¿Te da vergüenza la cámara? Promociona tu trabajo sin mostrar la cara. Gratis en inema.club, directo en internet.">
+<meta property="og:image" content="https://inematds.github.io/kit-sem-aparecer/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/kit-sem-aparecer/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/kit-sem-aparecer/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/kit-sem-aparecer/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206;
+    --amb:#FACC15; --amb-t:#FACC15;
+    --link:#FACC15; --foco:#FACC15;
+    --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --ok:#4ade80; --bad:#F0918A;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb:#a16207; --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --ok:#15803d; --bad:#A83426;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  code,pre{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO: grade 2x2 — título | banner ; botões | foto */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .forte{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(1.05rem,1.9vw,1.3rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.17rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .largo{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.m{max-width:760px;margin-top:24px}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .pub img{display:block;width:100%;height:auto;flex:none;aspect-ratio:3/2;object-fit:cover}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:30px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;border:2px solid var(--fill);color:var(--amb-t);font:800 1.35rem/42px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+  .analogia{margin-top:4px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+
+  /* os 4 caminhos */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:360px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .painel{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .painel .ctl{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .painel .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .linhas{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .linhas li{display:flex;gap:10px;align-items:center;font-size:.93rem;padding:6px 8px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+  .linhas .ic{flex:none;width:22px;text-align:center;font-size:.95rem}
+  .linhas .dim{color:var(--mut)}
+  .legenda{color:var(--mut);font-size:.82rem;margin-top:8px;text-align:center}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;color:var(--mut);white-space:nowrap}
+
+  /* roteiros */
+  .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.12rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:10px}
+  .bloco ol,.bloco ul{margin:10px 0 0;padding-left:1.2em;display:grid;gap:6px;color:var(--mut);font-size:.95rem}
+  .bloco ol b,.bloco ul b{color:var(--txt);font-weight:600}
+  .cta-ex{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .cta-ex .bloco{border-top:4px solid var(--dash)}
+  .cta-ex .bloco.certo{border-top-color:var(--fill)}
+  .cta-ex q{display:block;font:600 1.02rem/1.45 Sora,sans-serif;margin-top:6px;quotes:"\201C" "\201D"}
+  .etq{display:inline-block;font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.4em .6em;border-radius:6px;border:1px solid var(--dash);color:var(--mut)}
+  .certo .etq{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+
+  /* 3x3x3 */
+  .conta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:28px}
+  .conta .t{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;text-align:center;min-width:120px}
+  .conta .t b{display:block;font:800 2.2rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .conta .t span{color:var(--mut);font-size:.9rem}
+  .conta .op{font:800 1.6rem Sora,sans-serif;color:var(--mut)}
+  .conta .t.total{border-color:var(--fill)}
+  .combo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:4px}
+  .combo .colm{display:grid;gap:6px}
+  .combo .colm p{font:600 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);text-align:center}
+  .combo .pc{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 6px;text-align:center;font:800 1rem Sora,sans-serif;transition:background .25s,color .25s,border-color .25s}
+  .combo .pc.on{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .saida{margin-top:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:600 .9rem/1.4 "JetBrains Mono",monospace;text-align:center;min-height:2.9em}
+  .barra{height:6px;border-radius:99px;background:var(--line);margin-top:10px;overflow:hidden}
+  .barra i{display:block;height:100%;width:0;background:var(--fill)}
+  .rodadas{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .rodadas li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .rodadas b{display:block;font:800 1.05rem Sora,sans-serif;margin-bottom:6px}
+  .rodadas code{font-size:.85rem;color:var(--amb-t)}
+  .rodadas span{display:block;color:var(--mut);font-size:.93rem;margin-top:6px}
+  .cmd{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .cmd h3{font-size:1.05rem;font-weight:800;margin-bottom:8px}
+  .cmd pre{margin:10px 0;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;font-size:.88rem;white-space:pre-wrap;overflow-wrap:anywhere}
+  .cmd .c{color:var(--mut)}
+
+  /* questões */
+  .questao{margin-top:40px;padding-top:30px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+  .questao .analogia{margin-top:18px}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font-size:.88rem;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+
+  /* vídeo */
+  .video-pendente{margin-top:22px;aspect-ratio:16/9;max-width:760px;border:1.5px dashed var(--dash);border-radius:16px;background:var(--bg2);display:grid;place-items:center;text-align:center;padding:20px;color:var(--mut);font:600 1rem Sora,sans-serif}
+
+  /* exemplo */
+  .numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.3rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+  #prova .sub{max-width:52em}
+  .terminal{margin:22px 0 0;max-height:420px;overflow:auto;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:.84rem;line-height:1.55;white-space:pre}
+  .terminal .c{color:var(--mut)}
+  .terminal .k{color:var(--amb-t)}
+
+  /* relacionados */
+  .rel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+  .rel a{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--txt)}
+  .rel a:hover{border-color:var(--fill)}
+  .rel .tipo{font:600 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .rel b{font:800 1.02rem/1.25 Sora,sans-serif}
+  .rel span.d{color:var(--mut);font-size:.9rem}
+  .rel a.curso{grid-column:span 2;border-color:var(--dash)}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "f2" "bot" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos,.tres-c,.duas,.cta-ex,.rodadas{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .jl-viz{max-width:420px;width:100%;margin:0 auto}
+    .rel{grid-template-columns:1fr 1fr}
+    .rel a.curso{grid-column:span 2}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+    .conta .t{min-width:0;flex:1 1 40%}
+    .conta .op{display:none}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .tag{margin-top:0}
+    .rel,.numeros{grid-template-columns:1fr}
+    .rel a.curso{grid-column:auto}
+    .pedido-barra .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones">
+    <a href="#caminhos">Los 4 caminos</a><a href="#metodo">3×3×3</a><a href="#importantes">Temas clave</a><a href="#comecar">En la práctica</a><a href="#video">Video</a><a href="#prova">Ejemplo</a><a href="#relacionados">Cursos</a>
+  </nav>
+  <span class="lang" aria-label="Idioma">
+    <a href="../">PT</a>
+    <a href="../en/">EN</a>
+    <a class="on" href="./" aria-current="true">ES</a>
+  </span>
+</div></div>
+
+<!-- ========== INICIO ========== -->
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="forte">Sin aparecer</span> <span class="esp">kit gratis de INEMA</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">¿Miedo a la cámara?</span> <span class="l">Promociona sin tu cara.</span> <span class="l"><em>Voz, manos o avatar.</em></span></span>
+    </h1>
+    <p class="lead">Necesitas promocionar tu trabajo y te bloqueas a la hora de encender la cámara. El kit Promociona sin aparecer te muestra cómo hacer videos cortos sin tu cara, con guiones listos, y un método para descubrir qué inicio de video hace que la persona deje de deslizar la pantalla.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-es.jpg" alt="Promociona sin aparecer: videos cortos sin mostrar la cara" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Elegir mi camino
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn ghost" href="#metodo">Ver el método 3×3×3</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis y abierto. Sin programar: guiones, ganchos y una hoja de cálculo.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Para dueños de pequeños negocios, profesionales independientes, artesanos y freelancers.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Probado el 07/12/2026: 9 piezas de texto se convirtieron en 27 guiones de ~36 a ~43 s.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Unas manos graban con el celular, montado en un soporte, un pastel decorado sobre la mesa de trabajo; la cara queda fuera del cuadro" width="1100" height="733"></figure>
+</div></header>
+
+<main>
+
+<!-- ========== EN UNA FRASE ========== -->
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">En una frase</p>
+  <p class="frase"><strong>Quieres que más gente conozca tu trabajo, sin tener que aparecer en video.</strong> Este kit gratuito de INEMA te enseña a hacer reels, shorts y videos de TikTok sin mostrar la cara, con contenido que retiene a la persona. Incluye:</p>
+  <ul class="tres-j">
+    <li><b>los 4 caminos</b>: solo voz + imágenes, manos o pantalla, avatar de foto y avatar de video, con los cuidados éticos;</li>
+    <li><b>los guiones</b>: 6 modelos de reel de 30 a 60 s y 20 ganchos para los 3 primeros segundos;</li>
+    <li><b>la serie "responde comentario"</b>: las preguntas de tus clientes se convierten en videos nuevos cada semana;</li>
+    <li><b>el método 3×3×3</b>: 9 piezas se convierten en 27 versiones del mismo video, para que pruebes qué inicio funciona.</li>
+  </ul>
+  <p class="mut">El avatar y la voz con IA quitan la vergüenza de la cámara del camino; la confianza viene del trabajo real que muestras y de las preguntas que respondes.</p>
+</div></div></section>
+
+<!-- ========== PARA QUIÉN ========== -->
+<section id="quem"><div class="wrap">
+  <p class="kicker">Para quién</p>
+  <h2>Es para ti si necesitas promocionarte y no quieres encender la cámara</h2>
+  <div class="publicos">
+    <article class="pub"><img src="../assets/quem-negocio.jpg" alt="Artesana en su taller graba con el celular sus propias manos empacando una pieza de cerámica" loading="lazy" width="760" height="507">
+      <h3>Tienes un pequeño negocio</h3>
+      <p>Haces pasteles, cerámica, reparaciones o remodelaciones, y tu trabajo se ve bonito. La cámara muestra tus manos trabajando, y tu voz lo explica.</p>
+      <p class="usa">Usa: <b>las manos, el antes y después y el detrás de cámaras</b></p></article>
+    <article class="pub"><img src="../assets/quem-liberal.jpg" alt="Nutricionista en el consultorio mira la laptop, donde habla un avatar digital" loading="lazy" width="760" height="507">
+      <h3>Eres profesional independiente</h3>
+      <p>Nutricionista, abogado, contador: tu servicio es explicar. Con solo la voz e imágenes basta, y un avatar le da una cara al video sin que sea la tuya.</p>
+      <p class="usa">Usa: <b>la voz, el avatar y el responde comentario</b></p></article>
+    <article class="pub"><img src="../assets/quem-tela.jpg" alt="Diseñador freelancer sonríe frente a un monitor con una línea de tiempo de edición de video" loading="lazy" width="760" height="507">
+      <h3>Trabajas en la computadora</h3>
+      <p>Diseñador, programador, creador que prefiere quedarse detrás de cámaras. Graba la pantalla mientras trabajas y prueba con el 3×3×3 qué inicio engancha más.</p>
+      <p class="usa">Usa: <b>la pantalla grabada y el 3×3×3</b></p></article>
+  </div>
+</div></section>
+
+<!-- ========== CÓMO FUNCIONA ========== -->
+<section id="passos"><div class="wrap">
+  <figure class="largo"><img src="../assets/banner-grade-es.jpg" alt="Las piezas del kit: 4 caminos, 6 guiones de reel, 20 ganchos, responde comentario, método 3×3×3 y cuidados éticos" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">Cómo funciona</p>
+  <h2>Cómo funciona, en 6 pasos</h2>
+  <p class="sub">Tú eliges el camino y escribes. Las métricas de tu red te dicen qué inicio funciona, y las preguntas del público se convierten en los próximos videos.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Elige tu camino</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Lees los 4 caminos y te quedas con uno para empezar: solo voz, manos o pantalla, avatar de foto o avatar de video. Puedes cambiar después.</p></div>
+      <p class="porque"><span>Por qué</span>Cada camino pide algo diferente: tiempo, herramienta o suscripción.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Escribe el guion</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Tomas uno de los 6 modelos, cambias los campos entre corchetes por tu caso y eliges un gancho entre los 20.</p></div>
+      <div class="quem"><span class="tag ia">La IA</span><p>Si quieres, ChatGPT o Claude te ayuda a llenarlo, con la solicitud lista del final de la página.</p></div>
+      <p class="porque"><span>Por qué</span>Lo que retiene a la persona es el contenido, no la cara.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Graba o genera</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Grabas la voz en el celular, filmas las manos o la pantalla, o generas el video en una herramienta de avatar.</p></div>
+      <p class="porque"><span>Por qué</span>¿Te equivocaste en una frase? Vuelves a grabar solo esa. Nadie ve tu cara.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">4</span><h3>Prueba el inicio con el 3×3×3</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Escribes 3 aperturas, 3 medios y 3 finales y grabas las 9 piezas.</p></div>
+      <div class="quem"><span class="tag prog">El programa</span><p>Combina todo en 27 guiones y 27 videos numerados, y prepara la hoja de medición. Sin programar, armas las versiones en tu editor.</p></div>
+      <p class="porque"><span>Por qué</span>9 piezas valen por 27 videos, y comparas una cosa a la vez.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">5</span><h3>Publica, mide y decide</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Publicas en 3 rondas y anotas 48 horas después cuántos pasaron de los 3 primeros segundos, cuánto vieron y cuántos comentaron.</p></div>
+      <div class="quem"><span class="tag prog">El programa</span><p>Lee la hoja, compara cada pieza solo entre versiones que cambian solo esa pieza y marca la mejor.</p></div>
+      <p class="porque"><span>Por qué</span>Nadie sabe de antemano qué inicio funciona. Tu público te lo dice.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">6</span><h3>Responde las preguntas en video</h3></header>
+      <div class="quem"><span class="tag">Tú</span><p>Anotas las preguntas que llegan y publicas un "responde comentario" por semana.</p></div>
+      <p class="porque"><span>Por qué</span>Dejas de inventar temas, y quien preguntó vuelve para ver la respuesta.</p>
+    </article>
+  </div>
+</div></section>
+
+<!-- ========== LOS 4 CAMINOS ========== -->
+<section id="caminhos"><div class="wrap">
+  <p class="kicker">Los 4 caminos</p>
+  <h2>Cuatro formas de aparecer sin aparecer</h2>
+  <p class="sub">Del más simple al más trabajoso. Elige uno para empezar. "Costo" es el tipo de gasto, no el precio: los planes de las herramientas cambian, así que revisa la página de cada una antes de suscribirte.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="jl-viz"><div class="painel">
+        <ul class="linhas">
+          <li><span class="ic">▣</span><span><b>En pantalla:</b> <span class="dim">fotos de tu trabajo, capturas, frases grandes</span></span></li>
+          <li><span class="ic">♪</span><span><b>Necesitas:</b> <span class="dim">tu voz (o una voz sintética) y un editor de celular</span></span></li>
+          <li><span class="ic">$</span><span><b>Costo:</b> <span class="dim">gratis</span></span></li>
+          <li><span class="ic">↗</span><span><b>Esfuerzo para empezar:</b> <span class="dim">bajo</span></span></li>
+        </ul>
+      </div></div>
+      <div class="jl-txt">
+        <p class="num">Camino 1</p>
+        <h3>Solo voz + imágenes</h3>
+        <p class="bom">Para empezar hoy, con fotos que ya tienes.</p>
+        <p>Tú narras y en pantalla pasan fotos del trabajo, capturas y frases grandes. Si ni siquiera quieres usar tu voz, una voz sintética (el texto se vuelve habla) lee por ti. Sin cara, la conexión viene toda de la voz y del texto: habla claro y con ritmo. Una foto real de tu trabajo retiene más que una imagen de banco.</p>
+        <p class="analogia"><b>Como en el día a día:</b> el locutor de radio. Nadie ve su cara, y todo el mundo reconoce su voz.</p>
+        <ul class="chips"><li>gratis</li><li>el más rápido</li><li>antes y después, detrás de cámaras</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-viz"><div class="painel">
+        <ul class="linhas">
+          <li><span class="ic">▣</span><span><b>En pantalla:</b> <span class="dim">tus manos trabajando, o la pantalla de la computadora</span></span></li>
+          <li><span class="ic">♪</span><span><b>Necesitas:</b> <span class="dim">celular en un soporte o grabador de pantalla, y tu voz</span></span></li>
+          <li><span class="ic">$</span><span><b>Costo:</b> <span class="dim">gratis</span></span></li>
+          <li><span class="ic">↗</span><span><b>Esfuerzo para empezar:</b> <span class="dim">bajo</span></span></li>
+        </ul>
+      </div></div>
+      <div class="jl-txt">
+        <p class="num">Camino 2</p>
+        <h3>Manos o pantalla grabada</h3>
+        <p class="bom">Para demostrar que eres tú quien lo hace, sin mostrar la cara.</p>
+        <p>El celular en un soporte, apuntando a la mesa de trabajo, muestra tus manos cocinando, reparando, dibujando o empacando. O el grabador de pantalla muestra la computadora mientras explicas. Con las manos ocupadas, conviene grabar sin hablar y narrar después.</p>
+        <p class="analogia"><b>Como en el día a día:</b> el programa de cocina filmado desde arriba. Ni recuerdas la cara de la cocinera, y confías en la receta porque la viste hacer.</p>
+        <ul class="chips"><li>gratis</li><li>prueba real</li><li>tutorial y detrás de cámaras</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-viz"><div class="painel">
+        <ul class="linhas">
+          <li><span class="ic">▣</span><span><b>En pantalla:</b> <span class="dim">una foto que habla y mueve la boca</span></span></li>
+          <li><span class="ic">♪</span><span><b>Necesitas:</b> <span class="dim">una foto de frente, un audio y una herramienta de avatar</span></span></li>
+          <li><span class="ic">$</span><span><b>Costo:</b> <span class="dim">algunas tienen prueba gratis limitada; el uso frecuente pide suscripción</span></span></li>
+          <li><span class="ic">↗</span><span><b>Esfuerzo para empezar:</b> <span class="dim">medio</span></span></li>
+        </ul>
+      </div></div>
+      <div class="jl-txt">
+        <p class="num">Camino 3</p>
+        <h3>Avatar de foto</h3>
+        <p class="bom">Para tener en pantalla una cara que no es la tuya.</p>
+        <p>Una herramienta de avatar (ejemplos: HeyGen, Kling) toma una foto y la hace decir tu audio. La foto puede ser tuya o de un personaje creado para la marca. El movimiento es limitado, y a veces la boca se desincroniza: revisa antes de publicar.</p>
+        <p class="analogia"><b>Como en el día a día:</b> la mascota de la marca. Todos saben que es un personaje, y se vuelve la cara de la empresa.</p>
+        <ul class="chips"><li>personaje fijo</li><li>privacidad</li><li>revisar la boca</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-viz"><div class="painel">
+        <ul class="linhas">
+          <li><span class="ic">▣</span><span><b>En pantalla:</b> <span class="dim">una versión digital tuya, que dice cualquier texto</span></span></li>
+          <li><span class="ic">♪</span><span><b>Necesitas:</b> <span class="dim">un video de referencia tuyo, tu voz y una herramienta de avatar</span></span></li>
+          <li><span class="ic">$</span><span><b>Costo:</b> <span class="dim">en general, suscripción</span></span></li>
+          <li><span class="ic">↗</span><span><b>Esfuerzo para empezar:</b> <span class="dim">alto al inicio, bajo después</span></span></li>
+        </ul>
+      </div></div>
+      <div class="jl-txt">
+        <p class="num">Camino 4</p>
+        <h3>Avatar de video (gemelo digital)</h3>
+        <p class="bom">Para hacer muchos videos por semana sin cámara.</p>
+        <p>Grabas una sola vez un video de referencia, siguiendo las instrucciones de la herramienta (ejemplo: HeyGen). Ella crea una versión digital tuya, que después dice cualquier texto, y la voz se puede clonar (ejemplo: ElevenLabs). Esa grabación no tiene que verse bonita como un video publicado. Quien te conoce puede notar que es un avatar: sé transparente.</p>
+        <p class="analogia"><b>Como en el día a día:</b> la foto del pasaporte. Te la tomas una vez, con reglas, y te sirve por mucho tiempo.</p>
+        <ul class="chips"><li>una sola grabación</li><li>escala</li><li>la confianza sigue siendo tuya</li></ul>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th></th><th>1. Solo voz</th><th>2. Manos o pantalla</th><th>3. Avatar de foto</th><th>4. Avatar de video</th></tr></thead>
+    <tbody>
+      <tr><th>En pantalla</th><td>fotos, capturas, frases</td><td>las manos o la pantalla</td><td>una foto que habla</td><td>una versión digital tuya</td></tr>
+      <tr><th>Costo</th><td>gratis</td><td>gratis</td><td>prueba gratis limitada o suscripción</td><td>en general, suscripción</td></tr>
+      <tr><th>Esfuerzo</th><td>bajo</td><td>bajo</td><td>medio</td><td>alto al inicio, bajo después</td></tr>
+      <tr><th>Ideal para</th><td>empezar hoy</td><td>artesano, cocinero, técnico, diseñador</td><td>personaje de la marca</td><td>muchos videos por semana</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<!-- ========== GUIONES Y GANCHOS ========== -->
+<section id="roteiros"><div class="wrap">
+  <p class="kicker">Guiones y ganchos</p>
+  <h2>Qué decir: guiones listos, ganchos y una serie que no se acaba</h2>
+  <p class="sub">Los 6 guiones funcionan en los 4 caminos: narrados por ti, por una voz sintética o por un avatar. Todos tienen la misma forma: gancho, una sola idea con una prueba en pantalla, y una pregunta al final.</p>
+  <div class="tres-c">
+    <div class="bloco">
+      <h3>6 guiones de reel</h3>
+      <ol>
+        <li><b>Antes y después</b>: tienes un resultado que mostrar</li>
+        <li><b>Deja de hacer</b>: tu cliente comete un error común</li>
+        <li><b>Tres pasos</b>: puedes enseñar algo útil rápido</li>
+        <li><b>Mito o verdad</b>: existe una creencia equivocada en tu rubro</li>
+        <li><b>Detrás de cámaras</b>: tu proceso se ve bonito</li>
+        <li><b>Responde comentario</b>: alguien hizo una buena pregunta</li>
+      </ol>
+    </div>
+    <div class="bloco">
+      <h3>20 ganchos, 5 tipos</h3>
+      <ul>
+        <li><b>Dolor:</b> "Publicas todos los días y nadie pregunta el precio."</li>
+        <li><b>Deseo:</b> "Tu [espacio/pieza/proyecto] puede quedar así en [tiempo real]."</li>
+        <li><b>Número:</b> "Tres pasos para que [resultado] sin [lo que la persona teme]."</li>
+        <li><b>Contraste:</b> "Deja de [error común] si quieres [resultado]."</li>
+        <li><b>Pregunta:</b> "¿Por qué tu [producto] no se vende, aunque sea bueno?"</li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>Serie "responde comentario"</h3>
+      <ol>
+        <li><b>La pregunta</b>, leída tal como llegó (0–3 s)</li>
+        <li><b>La respuesta corta</b> con una comparación (3–25 s)</li>
+        <li><b>La prueba</b> en pantalla (25–45 s)</li>
+        <li><b>La siguiente pregunta</b> para quien ve (45–60 s)</li>
+      </ol>
+      <p class="mut" style="margin-top:10px">Empieza con 1 por semana, siempre el mismo día. La estrella del video es la pregunta, no tu cara.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:44px;font-size:1.35rem;font-weight:800">El final de todo guion: una pregunta de verdad</h3>
+  <p class="sub">Pedir una palabra clave en los comentarios, mandar al link en la bio o prometer enviar algo por mensaje directo cambia la conversación por una contraseña. Una pregunta sobre la experiencia de la persona genera comentarios que respondes, y cada respuesta se vuelve el próximo video.</p>
+  <div class="cta-ex">
+    <div class="bloco certo"><span class="etq">Usa</span><q>Y tú: ¿tienes algún mueble de familia guardado en casa esperando reparación? La tabla de restauración está en mi sitio, con fotos de otros antes y después.</q><p class="mut" style="margin-top:10px">Del guion "Antes y después", ejemplo de la carpintería.</p></div>
+    <div class="bloco"><span class="etq">Evita</span><p style="margin-top:8px">Pedir que la persona escriba una palabra para recibir algo, o mandarla a buscar un link. Nadie cuenta nada de sí mismo, y no tienes qué responder.</p></div>
+  </div>
+</div></section>
+
+<!-- ========== MÉTODO 3x3x3 ========== -->
+<section id="metodo"><div class="wrap">
+  <p class="kicker">El método 3×3×3</p>
+  <h2>9 piezas, 27 versiones: descubre qué inicio retiene la atención</h2>
+  <p class="sub">Nadie sabe antes de probar qué inicio hace que la persona deje de deslizar la pantalla. Preparas 3 aperturas, 3 medios y 3 finales, y cualquier apertura encaja con cualquier medio y con cualquier final.</p>
+  <div class="conta" aria-label="3 aperturas por 3 medios por 3 finales es igual a 27 versiones">
+    <div class="t"><b>3</b><span>aperturas · 3 a 8 s</span></div><span class="op" aria-hidden="true">×</span>
+    <div class="t"><b>3</b><span>medios · 20 a 40 s</span></div><span class="op" aria-hidden="true">×</span>
+    <div class="t"><b>3</b><span>finales · 5 a 10 s</span></div><span class="op" aria-hidden="true">=</span>
+    <div class="t total"><b>27</b><span>versiones del mismo video</span></div>
+  </div>
+
+  <div class="jeito-l" style="margin-top:36px">
+    <div class="jl-viz">
+      <div class="painel" data-combo>
+        <div class="ctl"><span>Las 27 combinaciones del ejemplo</span><button type="button" data-btn>Pausar</button></div>
+        <div class="combo">
+          <div class="colm"><p>Apertura</p><span class="pc" data-p="A1">A1</span><span class="pc" data-p="A2">A2</span><span class="pc" data-p="A3">A3</span></div>
+          <div class="colm"><p>Medio</p><span class="pc" data-p="M1">M1</span><span class="pc" data-p="M2">M2</span><span class="pc" data-p="M3">M3</span></div>
+          <div class="colm"><p>Final</p><span class="pc" data-p="F1">F1</span><span class="pc" data-p="F2">F2</span><span class="pc" data-p="F3">F3</span></div>
+        </div>
+        <p class="saida" data-saida aria-live="off">V01  A1-M1-F1  102 palabras  ~41 s</p>
+        <div class="barra"><i data-barra></i></div>
+        <p class="legenda">Números reales de la salida de combina.py, ejecutado el 07/12/2026.</p>
+      </div>
+    </div>
+    <div class="jl-txt">
+      <p class="num">Por qué funciona</p>
+      <h3>Comparas una cosa a la vez</h3>
+      <p class="bom">Dos versiones que solo cambian la apertura muestran el efecto de la apertura.</p>
+      <p>Grabas o generas 9 piezas cortas, no 27 videos. Unirlas es trabajo de edición, no de grabación. Y las piezas se vuelven inventario: la apertura ganadora regresa en el próximo tema.</p>
+      <p class="analogia"><b>Como en el día a día:</b> probar el pastel cambiando un ingrediente a la vez. Si cambias todo de golpe, no sabes qué lo hizo quedar bien.</p>
+      <ul class="chips"><li>apertura → quién pasó de los 3 s</li><li>medio → cuánto vieron</li><li>final → comentarios</li></ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:8px;font-size:1.35rem;font-weight:800">No necesitas publicar las 27: son 3 rondas, 9 publicaciones</h3>
+  <ol class="rodadas">
+    <li><b>1. Las aperturas</b><code>A1-M1-F1 · A2-M1-F1 · A3-M1-F1</code><span>Mira cuántos pasaron de los 3 primeros segundos.</span></li>
+    <li><b>2. Los medios</b><code>ganadora + M1, M2, M3</code><span>Mira cuánto del video vieron las personas.</span></li>
+    <li><b>3. Los finales</b><code>ganadoras + F1, F2, F3</code><span>Mira cuántos comentarios generó cada final.</span></li>
+  </ol>
+  <p class="sub">Anota las métricas de todas las versiones después del mismo intervalo (por ejemplo, 48 horas después de publicar). Con pocos cientos de visualizaciones por versión, una diferencia pequeña puede ser casualidad: cuenta la pieza que gana por un margen claro y repite en un segundo tema.</p>
+
+  <div class="duas">
+    <div class="bloco">
+      <h3>Sin programar</h3>
+      <p class="mut">Escribe las 9 piezas a partir de los ganchos y guiones, arma las versiones en el editor del celular (apertura + medio + final) y anota las métricas en la <a href="https://github.com/inematds/kit-sem-aparecer/blob/main/metodo-3x3x3/planilha.csv" target="_blank" rel="noopener">hoja de medición</a> (en portugués), que ya viene con las 27 filas y los códigos.</p>
+    </div>
+    <div class="cmd" style="margin-top:0">
+      <h3>Con el programa (Python 3, nada que instalar)</h3>
+<pre><span class="c"># 27 guiones + hoja de cálculo a partir de los 3 archivos de texto</span>
+python3 metodo-3x3x3/combina.py aberturas.txt meios.txt finais.txt --saida minhas-versoes
+<span class="c"># une A1.mp4 … F3.mp4 en las 27 versiones (necesita ffmpeg)</span>
+bash metodo-3x3x3/monta.sh modulos minhas-versoes/planilha.csv versoes
+<span class="c"># compara cada pieza y marca la mejor</span>
+python3 metodo-3x3x3/decide.py minhas-versoes/planilha.csv</pre>
+      <p class="mut">De la carpeta vacía a las 27 versiones medidas, con el árbol de carpetas y cada comando: <a href="https://github.com/inematds/kit-sem-aparecer/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">PLAYBOOK.md</a> (en portugués).</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== TEMAS IMPORTANTES ========== -->
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Temas importantes</p>
+  <h2>Dos preguntas antes del primer video</h2>
+
+  <div class="questao">
+    <h3 class="q-tit"><span>1</span>¿Usar un avatar o una voz de IA es engañar a quien ve?</h3>
+    <p class="sub">No, si sigues los cuidados. Aplican a los 4 caminos:</p>
+    <figure class="largo m"><img src="../assets/questao-etica.jpg" alt="Una mano activa un interruptor de confirmación en la pantalla del celular, junto a una tarjeta con una cara y un candado" loading="lazy" width="760" height="507"></figure>
+    <div class="duas">
+      <div class="bloco"><h3>Haz</h3><ul>
+        <li><b>Usa solo tu cara y tu voz</b>, o las de quien lo autorizó. En las herramientas de gemelo digital, sigue la confirmación que hace la propia persona dentro de la plataforma.</li>
+        <li><b>Avisa que es IA</b> cuando la plataforma lo pida. Si tienes dudas, una línea en el texto del post basta: "presentador generado con IA".</li>
+        <li><b>Guarda los originales</b> (foto, video de referencia y audio) por separado.</li></ul></div>
+      <div class="bloco"><h3>No hagas</h3><ul>
+        <li><b>No hagas que el avatar diga</b> lo que la persona no diría en persona.</li>
+        <li><b>No presentes un personaje de IA</b> como cliente, especialista o empleado real.</li>
+        <li><b>No inventes testimonios</b> de clientes con un avatar. Los testimonios son de gente real.</li></ul></div>
+    </div>
+    <p class="analogia"><b>Como en el día a día:</b> el doblaje de una película. Nadie se siente engañado porque los créditos dicen quién dobló.</p>
+  </div>
+
+  <div class="questao">
+    <h3 class="q-tit"><span>2</span>Sin mi cara, ¿la gente va a confiar en mí?</h3>
+    <p class="sub">El avatar y la voz con IA quitan la vergüenza de la cámara del camino, pero no construyen confianza por sí solos. La confianza viene de tres cosas que el kit te ayuda a hacer:</p>
+    <figure class="largo m"><img src="../assets/questao-confianca.jpg" alt="Las manos de un carpintero lijan una pieza de madera mientras un celular graba desde arriba" loading="lazy" width="760" height="507"></figure>
+    <div class="tres-c">
+      <div class="bloco"><h3>Mostrar trabajo real</h3><p class="mut">Tus manos trabajando, el antes y después, el detrás de cámaras. Una prueba vale más que una cara.</p></div>
+      <div class="bloco"><h3>Responder preguntas de verdad</h3><p class="mut">La serie "responde comentario" muestra que escuchas y que sabes de lo que hablas.</p></div>
+      <div class="bloco"><h3>Aparecer con constancia</h3><p class="mut">Un video por semana, siempre el mismo día. El público aprende cuándo esperarte.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== ANTES DE EMPEZAR ========== -->
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Antes de empezar</p>
+  <h2>Lo que necesitas tener, y lo que el kit no promete</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Necesitas</h3>
+      <ul class="lista sim">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Un celular.</strong><span>Para grabar la voz, las manos o la pantalla, y un editor de video simple (los de celular sirven).</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Algo real que mostrar.</strong><span>Fotos del trabajo, el proceso, un resultado, las preguntas que hacen los clientes.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Una herramienta de avatar, solo en los caminos 3 y 4.</strong><span>Algunas tienen prueba gratis limitada; el uso frecuente pide suscripción. Revisa el plan en la página de la herramienta.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Python 3, solo si quieres el programa del 3×3×3.</strong><span>Sin él, la hoja de cálculo y el editor de video hacen lo mismo a mano. El armado en lote también pide ffmpeg.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>El kit no promete</h3>
+      <ul class="lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Que el avatar construya confianza por sí solo.</strong><span>La confianza viene de trabajo real, respuestas de verdad y constancia.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Qué apertura va a ganar.</strong><span>El ejemplo del kit no se publicó. Quien lo dice es tu público, con tus métricas.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Precios de las herramientas.</strong><span>HeyGen, Kling y ElevenLabs aparecen solo como ejemplos. Los planes cambian.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Certeza con pocos datos.</strong><span>Con pocas visualizaciones, la diferencia puede ser casualidad. Confírmalo en un segundo tema.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== EN LA PRÁCTICA ========== -->
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">En la práctica</p>
+  <h2>Para empezar, elige un camino y un guion</h2>
+  <ol class="tres">
+    <li><p>Lee los <a href="https://github.com/inematds/kit-sem-aparecer/blob/main/caminhos/escolha-seu-caminho.md" target="_blank" rel="noopener">4 caminos</a> (en portugués) y quédate con uno. Si tienes dudas, empieza por el 1 (solo voz) o por el 2 (manos): son gratis.</p></li>
+    <li><p>Abre los <a href="https://github.com/inematds/kit-sem-aparecer/blob/main/roteiros/README.md" target="_blank" rel="noopener">6 guiones</a> (en portugués), elige el que va con lo que tienes para mostrar, cambia los campos entre corchetes por tu caso y toma uno de los <a href="https://github.com/inematds/kit-sem-aparecer/blob/main/roteiros/ganchos.md" target="_blank" rel="noopener">20 ganchos</a> (en portugués). Léelo en voz alta antes de grabar.</p></li>
+    <li><p>Graba o genera, y cierra con una pregunta de verdad. Después, para probar qué inicio funciona, usa la <a href="https://github.com/inematds/kit-sem-aparecer/blob/main/metodo-3x3x3/planilha.csv" target="_blank" rel="noopener">hoja del 3×3×3</a> y publica primero las 3 versiones que solo cambian la apertura.</p></li>
+  </ol>
+
+  <h3 class="vh">Hacerlo junto con la IA</h3>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>¿Prefieres hacerlo junto con la IA? Pega esta solicitud en Claude Code o en Codex.</p>
+      <button class="btn" id="copiar" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar la solicitud</span></button>
+    </div>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/kit-sem-aparecer (el README, caminhos/escolha-seu-caminho.md, la carpeta roteiros, roteiros/ganchos.md, serie/responde-comentario.md y la carpeta metodo-3x3x3). El kit está en portugués; respóndeme en español. Quiero promocionar mi trabajo en video corto sin mostrar la cara. Hazme, una a la vez, preguntas sobre lo que hago, quién es mi cliente, qué puedo mostrar en pantalla y cuánto tiempo tengo por semana. Después dime, en lenguaje sencillo, cuál de los 4 caminos va conmigo y por qué. Escribe 3 aperturas de tipos diferentes, 3 medios y 3 finales que terminen con una pregunta de verdad, sin pedir una palabra en los comentarios ni mandar a un link. Genera las 27 combinaciones con el combina.py del kit y muéstrame las 3 versiones que solo cambian la apertura. No inventes números sobre mi trabajo: lo que falte, pregúntalo. Sigue los cuidados éticos del kit. No publiques nada ni cambies ningún archivo mío antes de mi sí.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+
+  <div class="cartoes3">
+    <div class="bloco"><h3>¿Solo quieres entenderlo, sin descargar nada?</h3><p class="mut">Lee los <a href="https://github.com/inematds/kit-sem-aparecer/blob/main/caminhos/escolha-seu-caminho.md" target="_blank" rel="noopener">caminos</a>, los <a href="https://github.com/inematds/kit-sem-aparecer/blob/main/roteiros/README.md" target="_blank" rel="noopener">guiones</a> y la <a href="https://github.com/inematds/kit-sem-aparecer/blob/main/serie/responde-comentario.md" target="_blank" rel="noopener">serie</a> (en portugués) directo en GitHub, en el navegador.</p></div>
+    <div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">No hay instalador: es una carpeta con textos, una hoja de cálculo y tres pequeños programas. Está en el repositorio <a href="https://github.com/inematds/kit-sem-aparecer" target="_blank" rel="noopener">github.com/inematds/kit-sem-aparecer</a>.</p></div>
+    <div class="bloco"><h3>¿Es técnico?</h3><p class="mut">Solo el 3×3×3 automático usa comandos. El proceso completo está en el <a href="https://github.com/inematds/kit-sem-aparecer#readme" target="_blank" rel="noopener">README</a> (en portugués), y el flujo de la carpeta vacía a las 27 versiones medidas, en el <a href="https://github.com/inematds/kit-sem-aparecer/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">PLAYBOOK.md</a>.</p></div>
+  </div>
+</div></div></section>
+
+<!-- ========== VIDEO ========== -->
+<section id="video"><div class="wrap">
+  <p class="kicker">Video</p>
+  <h2>Entiéndelo en pocos minutos</h2>
+  <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+  <p class="video-pendente">Video explicativo en producción</p>
+</div></section>
+
+<!-- ========== EL EJEMPLO ========== -->
+<section id="prova"><div class="wrap">
+  <p class="kicker">El ejemplo</p>
+  <h2>El 3×3×3 ejecutado de verdad sobre el propio kit</h2>
+  <p class="sub">El 07/12/2026, se ejecutó combina.py con 3 aperturas, 3 medios y 3 finales que promocionan este kit. <strong>Las versiones no se publicaron: el ejemplo muestra el programa funcionando, no qué apertura ganó.</strong> Eso lo descubres con las tuyas.</p>
+  <div class="numeros">
+    <div class="numero"><b>27</b><span>combinaciones, de V01 A1-M1-F1 a V27 A3-M3-F3, todas diferentes</span></div>
+    <div class="numero"><b>91–108</b><span>palabras por guion: la más corta es la V04, la más larga la V11</span></div>
+    <div class="numero"><b>~36–43 s</b><span>de duración estimada (2,5 palabras por segundo): todas caben en un reel de 30 a 60 s</span></div>
+  </div>
+  <div class="tabela-wrap" style="margin-top:26px">
+  <table class="tabela">
+    <thead><tr><th>Pieza</th><th>Tipo</th><th>Texto (resumen)</th></tr></thead>
+    <tbody>
+      <tr><th>A1</th><td>producto</td><td>"Promociona sin aparecer: un kit gratis de INEMA para que muestres tu trabajo en video sin mostrar la cara."</td></tr>
+      <tr><th>A2</th><td>a la contra</td><td>"Deja de posponer el video solo porque no quieres aparecer…"</td></tr>
+      <tr><th>A3</th><td>pregunta que pica</td><td>"¿Cuántos videos has dejado de grabar por vergüenza a la cámara?…"</td></tr>
+      <tr><th>M1 · M2 · M3</th><td>medios</td><td>los 4 caminos · los guiones y la serie · el método 3×3×3</td></tr>
+      <tr><th>F1 · F2 · F3</th><td>finales</td><td>tres preguntas de verdad (qué te lo impide, cuál sería tu primer video, voz o avatar) + "el kit está gratis en inema.club, directo en internet"</td></tr>
+    </tbody>
+  </table>
+  </div>
+<pre class="terminal" tabindex="0" aria-label="Salida de la terminal de combina.py"><span class="c">$</span> <span class="k">python3 metodo-3x3x3/combina.py exemplos/entrada/aberturas.txt exemplos/entrada/meios.txt exemplos/entrada/finais.txt --saida exemplos/saida</span>
+<span class="c"># rodado em 07/12/2026 00:24 (horário de Brasília), Python 3.12.3</span>
+
+combina.py 1.0.0 · 3 aberturas × 3 meios × 3 finais = 27 combinações
+
+V01  A1-M1-F1  102 palavras  ~41 s
+V02  A1-M1-F2  107 palavras  ~43 s
+V03  A1-M1-F3  102 palavras  ~41 s
+V04  A1-M2-F1   91 palavras  ~36 s
+V05  A1-M2-F2   96 palavras  ~38 s
+V06  A1-M2-F3   91 palavras  ~36 s
+V07  A1-M3-F1   91 palavras  ~36 s
+V08  A1-M3-F2   96 palavras  ~38 s
+V09  A1-M3-F3   91 palavras  ~36 s
+V10  A2-M1-F1  103 palavras  ~41 s
+V11  A2-M1-F2  108 palavras  ~43 s
+V12  A2-M1-F3  103 palavras  ~41 s
+V13  A2-M2-F1   92 palavras  ~37 s
+V14  A2-M2-F2   97 palavras  ~39 s
+V15  A2-M2-F3   92 palavras  ~37 s
+V16  A2-M3-F1   92 palavras  ~37 s
+V17  A2-M3-F2   97 palavras  ~39 s
+V18  A2-M3-F3   92 palavras  ~37 s
+V19  A3-M1-F1  103 palavras  ~41 s
+V20  A3-M1-F2  108 palavras  ~43 s
+V21  A3-M1-F3  103 palavras  ~41 s
+V22  A3-M2-F1   92 palavras  ~37 s
+V23  A3-M2-F2   97 palavras  ~39 s
+V24  A3-M2-F3   92 palavras  ~37 s
+V25  A3-M3-F1   92 palavras  ~37 s
+V26  A3-M3-F2   97 palavras  ~39 s
+V27  A3-M3-F3   92 palavras  ~37 s
+
+Mais curta: V04 (91 palavras, ~36 s) · mais longa: V11 (108 palavras, ~43 s)
+Gravado: exemplos/saida/roteiros.md
+Gravado: exemplos/saida/planilha.csv</pre>
+  <p class="sub">El armado en lote también se probó el 07/12/2026: 9 piezas de video de prueba de 2 s, generadas con ffmpeg, se convirtieron en 27 versiones en 1080×1920 en 26 s. Las entradas, los 27 guiones y la hoja de cálculo están en <a href="https://github.com/inematds/kit-sem-aparecer/tree/main/exemplos" target="_blank" rel="noopener">exemplos/</a> (en portugués).</p>
+</div></section>
+
+<!-- ========== CURSOS Y KITS RELACIONADOS ========== -->
+<section id="relacionados"><div class="wrap">
+  <p class="kicker">Cursos y kits relacionados</p>
+  <h2>Para profundizar, gratis</h2>
+  <div class="rel">
+    <a class="curso" href="https://inematds.github.io/curso-avatares-ia/" target="_blank" rel="noopener"><span class="tipo">Curso · para profundizar</span><b>Avatares, Lip Sync y Motion Control</b><span class="d">Profundiza en los caminos 3 y 4: elegir quién presenta, grabar la referencia, elegir y clonar la voz, y el primer presentador en HeyGen.</span></a>
+    <a href="https://inematds.github.io/kit-apareca-nas-ias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Aparece en Google y en ChatGPT</b><span class="d">Tu sitio fácil de encontrar en Google y de leer por las IA.</span></a>
+    <a href="https://inematds.github.io/kit-quanto-cobrar/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Cuánto cobrar</b><span class="d">Tu precio a partir de la cuenta que el cliente entiende.</span></a>
+    <a href="https://inematds.github.io/kit-prompt-fotografo/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Prompt Fotógrafo</b><span class="d">Pide la imagen de IA como la pide un fotógrafo.</span></a>
+    <a href="https://inematds.github.io/desafio-30-dias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit · en publicación</span><b>Desafío 30 Días</b><span class="d">Una tarea por día hasta el primer cliente de automatización.</span></a>
+  </div>
+</div></section>
+
+<!-- ========== PREGUNTAS ========== -->
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Preguntas</p>
+  <h2>Preguntas antes de empezar</h2>
+  <div class="faq">
+    <details><summary>¿Necesito programar?</summary><p>No. Los caminos, los guiones, los ganchos y la serie son para leer y usar. El 3×3×3 también se puede hacer a mano, con la hoja de cálculo y el editor de video. Los programas en Python solo arman las 27 versiones más rápido.</p></details>
+    <details><summary>¿Cuesta algo?</summary><p>El kit es gratis y abierto (licencia MIT). Los caminos 1 y 2 son gratis. Los caminos 3 y 4 usan una herramienta de avatar, que en general pide suscripción para uso frecuente.</p></details>
+    <details><summary>¿Y si no quiero usar ni mi voz?</summary><p>En el camino 1 y en el avatar de foto, una voz sintética (el texto se vuelve habla) lee el guion por ti.</p></details>
+    <details><summary>¿Para qué red sirve?</summary><p>Los guiones son para video corto de 30 a 60 s: Reels, Shorts y TikTok. Cuando la red lo pida, marca el contenido hecho o alterado con IA.</p></details>
+    <details><summary>¿Tengo que publicar las 27 versiones?</summary><p>No. En 3 rondas son 9 publicaciones: primero las aperturas, después los medios con la apertura ganadora, y después los finales.</p></details>
+    <details><summary>¿Y si tengo pocas visualizaciones?</summary><p>Una diferencia pequeña puede ser casualidad. Considera ganadora la pieza que gana por un margen claro y repite el resultado en un segundo tema.</p></details>
+  </div>
+</div></div></section>
+
+<!-- ========== CIERRE ========== -->
+<section class="fecho"><div class="wrap">
+  <h2>Y tú: ¿cuál de los 4 caminos va con tu trabajo?</h2>
+  <p>Elige el tuyo con el kit Promociona sin aparecer, gratis en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, directo en internet.</p>
+  <div class="cta"><a class="btn" href="#comecar">Elegir mi camino</a></div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>Promociona sin aparecer · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/kit-sem-aparecer" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+
+<script>
+(function(){
+  var K='kit-sem-aparecer-theme', b=document.body, t=document.getElementById('tema');
+  var L={claro:'Tema claro',escuro:'Tema oscuro',copiado:'Copiado',aviso:'Solicitud copiada.',sel:'Selecciona el texto y cópialo',pausar:'Pausar',repetir:'Repetir',palavras:'palabras'};
+  function rot(){ t.textContent = b.classList.contains('light') ? L.escuro : L.claro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  /* copiar o pedido */
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=L.copiado; av.textContent=L.aviso; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=L.sel; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+
+  /* 3x3x3 animado: percorre as 27 combinações reais (palavras e segundos de exemplos/saida/terminal.txt);
+     um loop rAF, pausado fora da tela; movimento reduzido = estado final parado */
+  var el=document.querySelector('[data-combo]'); if(!el) return;
+  var W=[102,107,102,91,96,91,91,96,91,103,108,103,92,97,92,92,97,92,103,108,103,92,97,92,92,97,92];
+  var pcs={}; [].forEach.call(el.querySelectorAll('.pc'),function(p){ pcs[p.getAttribute('data-p')]=p; });
+  var out=el.querySelector('[data-saida]'), bar=el.querySelector('[data-barra]'), btn=el.querySelector('[data-btn]');
+  var PASSO=900, total=27*PASSO+1800, tt=0, vis=false, play=true, rodando=false, ult=0;
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function cod(i){ return 'A'+(Math.floor(i/9)+1)+'-M'+(Math.floor(i/3)%3+1)+'-F'+(i%3+1); }
+  function pad(n){ return (n<10?'0':'')+n; }
+  function desenha(t){
+    var i=Math.min(26, Math.floor(t/PASSO)), c=cod(i).split('-');
+    for(var k in pcs) pcs[k].classList.toggle('on', c.indexOf(k)>-1);
+    out.textContent='V'+pad(i+1)+'  '+c.join('-')+'  '+W[i]+' '+L.palavras+'  ~'+Math.round(W[i]/2.5)+' s';
+    bar.style.width=((i+1)/27*100)+'%';
+  }
+  btn.addEventListener('click',function(){
+    if(reduz){ desenha(total); return; }
+    play=!play; btn.textContent=play?L.pausar:L.repetir; if(play&&tt>=27*PASSO) tt=0; kick();
+  });
+  if(reduz){ play=false; btn.textContent=L.repetir; desenha(total); return; }
+  function kick(){ if(!rodando&&vis&&play){ rodando=true; ult=performance.now(); requestAnimationFrame(loop); } }
+  function loop(now){ if(!vis||!play){ rodando=false; return; } tt+=Math.min(64,now-ult); ult=now; if(tt>=total) tt=0; desenha(tt); requestAnimationFrame(loop); }
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ vis=es[0].isIntersecting; kick(); },{threshold:.15}).observe(el); } else { vis=true; kick(); }
+  desenha(0);
+})();
+</script>
+</body>
+</html>

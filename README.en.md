@@ -1,5 +1,7 @@
 # Kit Divulgue sem Aparecer (Promote Without Showing Your Face)
 
+[![Kit Divulgue sem Aparecer (Promote Without Showing Your Face)](guia/assets/banner-en.jpg)](https://inematds.github.io/kit-sem-aparecer/guia/en/)
+
 **Are you shy about appearing on video, or do you simply not want to, but still need to promote your work? This kit shows you how to make short videos without showing your face: with your voice, with your hands, with an avatar, or with a digital version of yourself, plus a method to find out which video opening holds attention.** A free INEMA kit: 4 paths to choose from, 6 reel scripts, 20 hooks, the "answer a comment" series, and the 3×3×3 method with a script that builds 27 versions of the same video for you to test.
 
 🎬 Video: <!-- VIDEO -->
