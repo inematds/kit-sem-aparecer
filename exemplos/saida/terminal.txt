@@ -1,0 +1,36 @@
+$ python3 metodo-3x3x3/combina.py exemplos/entrada/aberturas.txt exemplos/entrada/meios.txt exemplos/entrada/finais.txt --saida exemplos/saida
+# rodado em 07/12/2026 00:24 (horário de Brasília), Python 3.12.3
+
+combina.py 1.0.0 · 3 aberturas × 3 meios × 3 finais = 27 combinações
+
+V01  A1-M1-F1  102 palavras  ~41 s
+V02  A1-M1-F2  107 palavras  ~43 s
+V03  A1-M1-F3  102 palavras  ~41 s
+V04  A1-M2-F1   91 palavras  ~36 s
+V05  A1-M2-F2   96 palavras  ~38 s
+V06  A1-M2-F3   91 palavras  ~36 s
+V07  A1-M3-F1   91 palavras  ~36 s
+V08  A1-M3-F2   96 palavras  ~38 s
+V09  A1-M3-F3   91 palavras  ~36 s
+V10  A2-M1-F1  103 palavras  ~41 s
+V11  A2-M1-F2  108 palavras  ~43 s
+V12  A2-M1-F3  103 palavras  ~41 s
+V13  A2-M2-F1   92 palavras  ~37 s
+V14  A2-M2-F2   97 palavras  ~39 s
+V15  A2-M2-F3   92 palavras  ~37 s
+V16  A2-M3-F1   92 palavras  ~37 s
+V17  A2-M3-F2   97 palavras  ~39 s
+V18  A2-M3-F3   92 palavras  ~37 s
+V19  A3-M1-F1  103 palavras  ~41 s
+V20  A3-M1-F2  108 palavras  ~43 s
+V21  A3-M1-F3  103 palavras  ~41 s
+V22  A3-M2-F1   92 palavras  ~37 s
+V23  A3-M2-F2   97 palavras  ~39 s
+V24  A3-M2-F3   92 palavras  ~37 s
+V25  A3-M3-F1   92 palavras  ~37 s
+V26  A3-M3-F2   97 palavras  ~39 s
+V27  A3-M3-F3   92 palavras  ~37 s
+
+Mais curta: V04 (91 palavras, ~36 s) · mais longa: V11 (108 palavras, ~43 s)
+Gravado: exemplos/saida/roteiros.md
+Gravado: exemplos/saida/planilha.csv

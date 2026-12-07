@@ -1,0 +1,9 @@
+# 3 meios (o desenvolvimento). Nenhum pode depender de uma abertura específica.
+# M1 · os 4 caminhos
+São quatro caminhos: só a sua voz com imagens, as suas mãos ou a tela do computador, um avatar feito de uma foto, ou um gêmeo digital feito de um vídeo seu. O kit mostra o que cada um exige, se dá para fazer grátis ou só com assinatura, e os cuidados, como avisar que é IA quando a plataforma pede.
+---
+# M2 · roteiros e série
+O kit traz seis roteiros prontos de trinta a sessenta segundos e vinte ganchos para os três primeiros segundos. Cada roteiro fecha com uma pergunta de verdade, que puxa comentário sem pedir palavra nenhuma. E a série "responde comentário" transforma as perguntas dos seus clientes em vídeos novos toda semana.
+---
+# M3 · o método 3×3×3
+O método três por três por três funciona assim: você grava ou gera três aberturas, três meios e três finais. Um script em Python combina tudo e monta vinte e sete versões numeradas. Você publica, anota quantas pessoas passaram dos três primeiros segundos e descobre qual abertura segura a atenção.
