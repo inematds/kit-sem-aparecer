@@ -12,9 +12,9 @@
 | 35–42 s | "[Número real do seu processo: horas, camadas, dias.] É por isso que [o que diferencia o seu produto]." | o produto pronto |
 | 42–50 s | "E você: [pergunta sobre a relação da pessoa com esse produto]? [O que você oferece] está em [onde]." | texto da pergunta |
 
-## Exemplo preenchido (confeitaria, 91 palavras, ~36 s)
+## Exemplo preenchido (confeitaria, 89 palavras, ~36 s)
 
-> É assim que nasce o bolo de aniversário que chega na sua mesa.
+> É assim que nasce o bolo de aniversário da sua mesa.
 >
 > Primeiro, a massa descansa uma noite inteira na geladeira. Aqui é onde ninguém imagina: o recheio é cozido no fogo baixo, mexendo sem parar, até soltar da panela. No fim, a cobertura vai em três camadas finas, não numa grossa.
 >

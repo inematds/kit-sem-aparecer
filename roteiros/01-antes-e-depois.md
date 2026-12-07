@@ -7,15 +7,15 @@
 
 | Tempo | Fala | Na tela |
 |---|---|---|
-| 0–3 s | "Do [estado ruim] ao [estado bom] em [tempo real]: veja como." | foto do ANTES com o texto "[ANTES → DEPOIS]" |
+| 0–3 s | "Do [estado ruim] ao [estado bom] em [tempo real]." | foto do ANTES com o texto "[ANTES → DEPOIS]" |
 | 3–15 s | "Esse [cliente/peça/projeto] chegou assim: [o problema em uma frase]." | o antes, de perto |
 | 15–35 s | "Eu fiz três coisas: [passo 1], [passo 2] e [passo 3]." | 3 cortes rápidos do processo |
 | 35–40 s | "E ficou assim." | o DEPOIS, parado por 2 s |
 | 40–45 s | "E você: [pergunta sobre o próprio caso da pessoa]? [O que você oferece] está em [onde]." | texto da pergunta |
 
-## Exemplo preenchido (marcenaria, 92 palavras, ~37 s)
+## Exemplo preenchido (marcenaria, 90 palavras, ~36 s)
 
-> Da cadeira largada no quintal à cadeira da sala em três dias: veja como.
+> Da cadeira largada no quintal à cadeira da sala em três dias.
 >
 > Essa cadeira chegou assim: verniz descascando, um pé bambo e o assento rasgado.
 >

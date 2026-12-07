@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""decide.py — lê a planilha do 3×3×3 preenchida e mostra a média de cada pedaço.
+"""decide.py — lê a planilha do 3×3×3 preenchida e compara cada pedaço de forma justa.
 
 Uso:  python3 decide.py planilha.csv
 
-- Abertura (A1, A2, A3): média de retencao_3s_pct
-- Meio (M1, M2, M3):     média de pct_assistido
-- Final (F1, F2, F3):    média de comentarios
+Cada parte só é comparada entre versões em que as OUTRAS duas partes são iguais:
+- Abertura (A1, A2, A3): pela retencao_3s_pct, com o mesmo meio e o mesmo final
+- Meio (M1, M2, M3):     pelo pct_assistido, com a mesma abertura e o mesmo final
+- Final (F1, F2, F3):    pelos comentarios, com a mesma abertura e o mesmo meio
 Só entram as linhas com a métrica preenchida. Aceita vírgula ou ponto como decimal.
 Python 3, só biblioteca padrão. Kit Divulgue sem Aparecer (INEMA, licença MIT).
 """
@@ -15,9 +16,9 @@ import sys
 from collections import defaultdict
 
 PARTES = [
-    ("abertura", "retencao_3s_pct", "retenção nos 3 s (%)"),
-    ("meio", "pct_assistido", "% assistido"),
-    ("final", "comentarios", "comentários"),
+    ("abertura", ("meio", "final"), "retencao_3s_pct", "retenção nos 3 s (%)"),
+    ("meio", ("abertura", "final"), "pct_assistido", "% assistido"),
+    ("final", ("abertura", "meio"), "comentarios", "comentários"),
 ]
 
 
@@ -42,24 +43,32 @@ def main(argv):
         print(f"ERRO: planilha não encontrada: {argv[1]}", file=sys.stderr)
         return 2
 
-    for parte, coluna, rotulo in PARTES:
-        valores = defaultdict(list)
+    for parte, outras, coluna, rotulo in PARTES:
+        # grupo = as outras duas partes fixas; dentro dele, valores por pedaço desta parte
+        grupos = defaultdict(lambda: defaultdict(list))
         for linha in linhas:
             v = numero(linha.get(coluna))
-            if v is not None and linha.get(parte):
-                valores[linha[parte]].append(v)
+            if v is None or not linha.get(parte):
+                continue
+            chave = tuple(linha.get(o, "") for o in outras)
+            grupos[chave][linha[parte]].append(v)
+
+        comparaveis = {k: g for k, g in grupos.items() if len(g) >= 2}
         print(f"{parte.upper()} · {rotulo}")
-        if not valores:
-            print("  (nenhuma linha com essa métrica preenchida)\n")
+        if not comparaveis:
+            print("  (ainda não há 2 versões que mudem só esta parte, com a métrica preenchida)\n")
             continue
-        medias = {k: sum(v) / len(v) for k, v in valores.items()}
-        topo = max(medias.values())
-        no_topo = [k for k in medias if medias[k] == topo]
-        for k in sorted(medias):
-            marca = ""
-            if k in no_topo:
-                marca = "  <- maior" if len(no_topo) == 1 else "  <- empate"
-            print(f"  {k}: {medias[k]:.1f}  ({len(valores[k])} versão(ões)){marca}")
+        for chave in sorted(comparaveis):
+            g = comparaveis[chave]
+            medias = {k: sum(v) / len(v) for k, v in g.items()}
+            topo = max(medias.values())
+            no_topo = [k for k in medias if medias[k] == topo]
+            print(f"  com {' + '.join(chave)}:")
+            for k in sorted(medias):
+                marca = ""
+                if k in no_topo:
+                    marca = "  <- maior" if len(no_topo) == 1 else "  <- empate"
+                print(f"    {k}: {medias[k]:.1f}{marca}")
         print()
     print("Lembrete: com poucas visualizações, diferença pequena pode ser acaso. "
           "Confirme a vencedora num segundo tema.")

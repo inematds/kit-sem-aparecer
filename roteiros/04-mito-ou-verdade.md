@@ -7,16 +7,16 @@
 
 | Tempo | Fala | Na tela |
 |---|---|---|
-| 0–3 s | "[Crença comum]? Isso é meia verdade, e pode te custar [perda concreta]." | "MITO OU VERDADE?" + a crença |
-| 3–20 s | "É verdade que [a parte certa]. Mas [a parte errada], porque [explicação simples]." | ✅ a parte certa / ❌ a parte errada |
+| 0–3 s | "[Crença comum]? Isso é meia verdade." | "MITO OU VERDADE?" + a crença |
+| 3–20 s | "E pode te custar [perda concreta]. É verdade que [a parte certa]. Mas [a parte errada], porque [explicação simples]." | ✅ a parte certa / ❌ a parte errada |
 | 20–35 s | "O que funciona é [o jeito certo]. Pense assim: [comparação do dia a dia]." | o jeito certo |
 | 35–45 s | "E você: [pergunta sobre o que a pessoa acreditava]? [O que você oferece] está em [onde]." | texto da pergunta |
 
 ## Exemplo preenchido (personal trainer, 98 palavras, ~39 s)
 
-> Treinar todo dia acelera o resultado? Isso é meia verdade, e pode te custar uma lesão.
+> Treinar todo dia acelera o resultado? Isso é meia verdade.
 >
-> É verdade que constância é o que mais conta. Mas o músculo cresce no descanso, não no treino. Treinar o mesmo músculo todo dia sem pausa tira justamente o tempo em que ele se recupera.
+> E pode te custar uma lesão. É verdade que constância é o que mais conta. Mas o músculo cresce no descanso, não no treino. Treinar o mesmo músculo todo dia sem pausa tira justamente o tempo em que ele se recupera.
 >
 > O que funciona é alternar: um dia pernas, outro dia braços e costas, e pelo menos um dia de descanso. Pense numa plantação: regar demais também mata.
 >

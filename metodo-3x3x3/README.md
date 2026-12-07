@@ -9,7 +9,7 @@ Você não sabe qual começo faz a pessoa parar de rolar a tela. Ninguém sabe a
 | `combina.py` | monta as 27 combinações e os 27 roteiros a partir de 3 arquivos de texto |
 | `planilha.csv` | a planilha vazia de medição, com as 27 linhas e os códigos |
 | `monta.sh` | junta os 9 pedaços de vídeo nas 27 versões, em lote (precisa do ffmpeg) |
-| `decide.py` | lê a planilha preenchida e mostra a média de cada abertura, meio e final |
+| `decide.py` | lê a planilha preenchida e compara cada abertura, meio e final só entre versões que mudam só aquela parte |
 
 ## Por que funciona
 
@@ -44,7 +44,7 @@ Você não sabe qual começo faz a pessoa parar de rolar a tela. Ninguém sabe a
    ```
    O passo a passo completo está no [`../PLAYBOOK.md`](../PLAYBOOK.md).
 5. **Publique e meça.** Anote na planilha as métricas de cada versão (abaixo).
-6. **Decida** com a regra do fim desta página. O `decide.py` calcula as médias por pedaço a partir da planilha preenchida:
+6. **Decida** com a regra do fim desta página. O `decide.py` lê a planilha preenchida e compara cada pedaço só entre versões que mudam só ele:
    ```bash
    python3 decide.py minhas-versoes/planilha.csv
    ```

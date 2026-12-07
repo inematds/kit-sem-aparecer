@@ -1,11 +1,12 @@
 # 20 ganchos para os 3 primeiros segundos
 
-O gancho decide se a pessoa fica ou rola a tela. Ele tem de dizer, em 8 a 10 palavras, **com quem é** e **o que a pessoa ganha ou deixa de perder**. Abaixo, 20 modelos em 5 tipos (4 de cada). Troque os `[campos]` pelo seu caso.
+O gancho decide se a pessoa fica ou rola a tela. Ele tem de dizer, em até 12 palavras, **com quem é** e **o que a pessoa ganha ou deixa de perder**. Abaixo, 20 modelos em 5 tipos (4 de cada). Troque os `[campos]` pelo seu caso.
 
 Como usar no [método 3×3×3](../metodo-3x3x3/): escolha 3 ganchos de **tipos diferentes** para as suas 3 aberturas. Assim você descobre qual tipo funciona com o seu público.
 
 **Regras de todos:**
 - Afirme. Não abra com pergunta morna ("Já imaginou…?", "Você já pensou…?", "Você sabia…?") nem com "Imagina…" ou "Neste vídeo…".
+- Se passar de 12 palavras, corte: o resto vira a frase de apoio, logo depois.
 - Na tela, a mesma ideia em texto grande, para quem assiste sem som. Ela fica parada pelo menos 3 s.
 - Número só se for seu e verdadeiro. Se não tiver, use outro tipo de gancho.
 

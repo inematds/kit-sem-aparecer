@@ -30,7 +30,7 @@
 minha-esteira/
 ├── combina.py          monta as 27 combinações e os roteiros (copiado do kit)
 ├── monta.sh            junta os pedaços nas 27 versões (copiado do kit)
-├── decide.py           calcula a média de cada pedaço (copiado do kit)
+├── decide.py           compara cada pedaço com os outros dois fixos (copiado do kit)
 ├── textos/
 │   ├── aberturas.txt   as 3 aberturas, separadas por ---
 │   ├── meios.txt       os 3 meios
@@ -81,7 +81,7 @@ Se quiser ajuda de um assistente, cole este pedido no Claude Code, no Codex ou n
 ```text
 Vou testar o método 3×3×3 num vídeo curto sobre: <SEU TEMA>. Público: <QUEM>.
 Escreva 3 aberturas, 3 meios e 3 finais, em português do Brasil, falando com "você".
-- Aberturas: 1 gancho de 8 a 10 palavras + 1 frase de apoio; cada uma de um tipo diferente
+- Aberturas: 1 gancho de até 12 palavras + 1 frase de apoio; cada uma de um tipo diferente
   (dor, desejo, número, contraste ou pergunta que cutuca). Não comece com "Imagina", "Neste vídeo",
   "Você sabia" nem "Já pensou".
 - Meios: 45 a 60 palavras cada, uma ideia só, com uma comparação do dia a dia.
@@ -153,12 +153,17 @@ Abra `medicao/planilha.csv` numa planilha e preencha, **48 horas depois de cada 
 python3 decide.py medicao/planilha.csv
 ```
 
-Ele mostra a média de cada abertura (pela retenção nos 3 s), de cada meio (pelo % assistido) e de cada final (pelos comentários), e marca o maior (ou o empate). Saída com dados de teste:
+Ele compara cada pedaço só entre versões que mudam só ele: as aberturas com o mesmo meio e o mesmo final (pela retenção nos 3 s), os meios com a mesma abertura e o mesmo final (pelo % assistido) e os finais com a mesma abertura e o mesmo meio (pelos comentários). Marca o maior de cada grupo, ou o empate. O formato da saída é este (os números são os seus):
 
 ```
 ABERTURA · retenção nos 3 s (%)
-  A1: 60.6  (9 versão(ões))  <- maior
+  com M1 + F1:
+    A1: <sua média>
+    A2: <sua média>  <- maior
+    A3: <sua média>
 ```
+
+Enquanto não houver 2 versões que mudem só uma parte, ele avisa: `(ainda não há 2 versões que mudem só esta parte, com a métrica preenchida)`.
 
 **Você decide:** com poucas centenas de visualizações, diferença pequena pode ser acaso. Fique com a vencedora só se ela ganhar por margem clara, e confirme num segundo tema.
 
@@ -187,7 +192,7 @@ Em 3 semanas você tem a abertura, o meio e o final vencedores de um tema.
 | `ERRO: falta o pedaço` | nome diferente (ex.: `a1.mp4`, `A1.mov`) | renomeie para `A1.mp4` etc., maiúsculo, em MP4 |
 | o ffmpeg reclama de áudio | um pedaço foi exportado sem som | exporte de novo com áudio (mesmo que seja silêncio) |
 | uma emenda soa estranha | um meio depende de uma abertura | reescreva o meio para começar sozinho e rode o passo 3 de novo |
-| `decide.py` diz "nenhuma linha" | métrica não preenchida ou planilha salva com `;` | preencha e salve como CSV separado por vírgula |
+| `decide.py` diz "ainda não há 2 versões" | só uma versão de cada grupo foi medida, a métrica está vazia ou a planilha foi salva com `;` | publique a rodada inteira (3 versões que mudam só uma parte), preencha e salve como CSV separado por vírgula |
 
 ## Próximos passos
 

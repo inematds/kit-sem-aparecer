@@ -14,9 +14,9 @@
 | 38–50 s | "Três: [passo]. [O erro que a maioria comete aqui]." | "3" + o passo |
 | 50–60 s | "E você: [pergunta sobre qual passo é mais difícil ou como a pessoa faz hoje]? [O que você oferece] está em [onde]." | texto da pergunta |
 
-## Exemplo preenchido (planilha no computador, 108 palavras, ~43 s)
+## Exemplo preenchido (planilha no computador, 106 palavras, ~42 s)
 
-> Três passos para você organizar as vendas do mês sem pagar sistema nenhum.
+> Três passos para organizar as vendas do mês sem pagar sistema.
 >
 > Funciona para quem vende pouco por dia e leva dez minutos para montar.
 >

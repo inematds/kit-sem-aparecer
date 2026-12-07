@@ -15,7 +15,7 @@ Mais ganchos, separados por tipo: [`ganchos.md`](ganchos.md).
 
 ## A estrutura de todos
 
-1. **Gancho (0 a 3 s).** Uma frase de 8 a 10 palavras que diz com quem é e o que a pessoa ganha ou deixa de perder. Afirma; não pergunta morno. Na tela, a mesma ideia em texto grande, para quem assiste sem som.
+1. **Gancho (0 a 3 s).** Uma frase de até 12 palavras que diz com quem é e o que a pessoa ganha ou deixa de perder. Afirma; não pergunta morno. Na tela, a mesma ideia em texto grande, para quem assiste sem som.
 2. **Desenvolvimento (3 a 50 s).** Uma ideia só, explicada com uma comparação do dia a dia e uma prova na tela (foto, tela, resultado). No máximo 3 itens falados; o resto vai na legenda.
 3. **CTA com pergunta (últimos 5 a 10 s).** Uma pergunta de verdade, que a pessoa responde com a própria experiência, e onde está o que você oferece.
 

@@ -100,8 +100,6 @@ Você não precisa mostrar o rosto para divulgar o seu trabalho. Precisa de uma 
 
 **Bom para:** quem quer escala (muitos vídeos por semana) e aceita gravar uma referência uma vez.
 
-> Este caminho foi o usado no vídeo de apresentação deste kit: o apresentador é o avatar do Nei, do INEMA, feito a partir de um vídeo dele.
-
 ---
 
 ## Cuidados éticos (valem para os 4 caminhos)
