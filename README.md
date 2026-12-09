@@ -4,7 +4,7 @@
 
 **Você tem vergonha de aparecer em vídeo, ou simplesmente não quer, e mesmo assim precisa divulgar o seu trabalho? Este kit mostra como fazer vídeos curtos sem mostrar o rosto: com a sua voz, com as suas mãos, com um avatar ou com uma versão digital sua, e um método para descobrir qual começo de vídeo segura a atenção.** Kit grátis do INEMA: 4 caminhos para escolher, 6 roteiros de reel, 20 ganchos, a série "responde comentário" e o método 3×3×3 com um script que monta 27 versões do mesmo vídeo para você testar.
 
-🎬 Vídeo: <!-- VIDEO -->
+🎬 Vídeo: https://www.youtube.com/watch?v=tjZMGNqacrs
 
 📖 Guia: https://inematds.github.io/kit-sem-aparecer/guia/
 

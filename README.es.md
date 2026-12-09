@@ -4,7 +4,7 @@
 
 **¿Te da vergüenza salir en video, o simplemente no quieres, y aun así necesitas promocionar tu trabajo? Este kit te muestra cómo hacer videos cortos sin mostrar la cara: con tu voz, con tus manos, con un avatar o con una versión digital tuya, y un método para descubrir qué comienzo de video retiene la atención.** Kit gratuito de INEMA: 4 caminos para elegir, 6 guiones de reel, 20 ganchos, la serie "responde comentario" y el método 3×3×3 con un script que arma 27 versiones del mismo video para que las pruebes.
 
-🎬 Video: <!-- VIDEO -->
+🎬 Video: https://www.youtube.com/watch?v=tjZMGNqacrs
 
 📖 Guía: https://inematds.github.io/kit-sem-aparecer/guia/es/
 
