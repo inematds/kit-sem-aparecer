@@ -38,6 +38,27 @@ Para quem precisa divulgar um trabalho e trava na hora de ligar a câmera: dono 
 4. **Teste qual abertura segura a atenção.** Escreva 3 aberturas, 3 meios e 3 finais e rode `python3 metodo-3x3x3/combina.py aberturas.txt meios.txt finais.txt --saida minhas-versoes`. Publique as versões e anote as métricas na planilha.
 5. **Transforme perguntas em vídeos.** Comece a série "responde comentário" com 1 vídeo por semana.
 
+## O que vem no kit
+
+Este kit serve para você divulgar o seu trabalho em vídeos curtos sem mostrar o rosto e testar, com o seu público, qual começo segura mais a atenção. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Guia dos 4 caminhos](caminhos/escolha-seu-caminho.md)**: compara voz com imagens, mãos ou tela, avatar de foto e avatar de vídeo: o que cada um exige, prós, contras e cuidados éticos.
+- **[6 modelos de roteiro](roteiros/)**: traz, em português, a fala e o que pôr na tela em vídeos de 30 a 60 segundos, com campos para trocar e um exemplo em cada.
+- **[20 ganchos](roteiros/ganchos.md)**: dá frases prontas para adaptar nos 3 primeiros segundos, em 5 tipos: dor, desejo, número, contraste e pergunta.
+- **[Série "Responde comentário"](serie/responde-comentario.md)**: ensina a coletar e escolher perguntas reais de clientes e a responder em vídeo, começando com um por semana.
+- **[Método 3×3×3](metodo-3x3x3/README.md)**: explica como 3 aberturas, 3 meios e 3 finais viram 27 versões, o que medir em cada uma e como decidir.
+- **[Combinador de roteiros](metodo-3x3x3/combina.py)**: junta os seus 9 textos em 27 roteiros, estima a duração de cada um e cria a planilha de medição. Pede Python 3.
+- **[Montador de vídeos](metodo-3x3x3/monta.sh)**: junta os seus 9 pedaços gravados em 27 vídeos verticais, de uma vez. Pede o ffmpeg, programa grátis de vídeo.
+- **[Comparador de resultados](metodo-3x3x3/decide.py)**: lê a planilha que você preencheu e marca o maior número entre versões que mudam só uma parte. Pede Python 3.
+
+**O que vem junto**
+
+- **[Planilha de medição](metodo-3x3x3/planilha.csv)**: traz, em português, as 27 versões já listadas e colunas para anotar visualizações, retenção, parte assistida e comentários.
+- **[Playbook](PLAYBOOK.md)**: mostra o caminho da pasta vazia à medição, com conferências, erros comuns e um pedido pronto para a sua IA escrever os textos.
+- **[Exemplo completo](exemplos/)**: mostra, em português, os textos de entrada, os 27 roteiros e a planilha sobre o próprio kit; as versões não foram publicadas.
+
 ## O processo, do início ao fim
 
 🧠 = você faz · ⚙️ = o script faz

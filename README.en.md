@@ -20,6 +20,8 @@ For anyone who needs to promote their work and freezes when it's time to turn on
 
 ## What's in the kit
 
+This kit helps you promote your work in short videos without showing your face and test, with your own audience, which opening holds attention best.
+
 | File | What it's for |
 |---|---|
 | [`caminhos/escolha-seu-caminho.md`](caminhos/escolha-seu-caminho.md) | the 4 ways to show up without showing up (voice + images only; hands or screen; photo avatar; digital twin), with what each one requires, cost (free or subscription), pros, cons, and ethical precautions |

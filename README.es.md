@@ -20,6 +20,8 @@ Para quien necesita promocionar un trabajo y se bloquea al momento de encender l
 
 ## Qué incluye el kit
 
+Este kit te ayuda a dar a conocer tu trabajo en videos cortos sin mostrar la cara y a probar, con tu público, qué inicio retiene más la atención.
+
 | Archivo | Para qué sirve |
 |---|---|
 | [`caminhos/escolha-seu-caminho.md`](caminhos/escolha-seu-caminho.md) | las 4 formas de aparecer sin aparecer (solo voz + imágenes; manos o pantalla; avatar de foto; gemelo digital), con lo que exige cada una, costo (gratis o suscripción), pros, contras y cuidados éticos |
