@@ -38,6 +38,14 @@ Para quem precisa divulgar um trabalho e trava na hora de ligar a câmera: dono 
 4. **Teste qual abertura segura a atenção.** Escreva 3 aberturas, 3 meios e 3 finais e rode `python3 metodo-3x3x3/combina.py aberturas.txt meios.txt finais.txt --saida minhas-versoes`. Publique as versões e anote as métricas na planilha.
 5. **Transforme perguntas em vídeos.** Comece a série "responde comentário" com 1 vídeo por semana.
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Com a sua voz, as suas mãos ou a tela, dá para fazer tudo sem pagar. O gasto aparece se você usar avatar ou voz de IA: algumas ferramentas têm teste grátis limitado, e o uso frequente pede assinatura. Confira o preço no site oficial.
+
+- **🧠 IA:** Opcional: você cola o pedido pronto na sua IA e ela escreve as 3 aberturas, os 3 meios e os 3 finais. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Combinar os textos em 27 roteiros, montar os 27 vídeos e comparar os resultados. Roda no seu computador com Python 3 e ffmpeg, sem gastar IA.
+- **🔌 Serviço externo:** O kit não chama nenhuma API. Ferramentas de avatar e voz são opcionais, usadas por você no site delas, e podem cobrar assinatura ou créditos.
+
 ## O que vem no kit
 
 Este kit serve para você divulgar o seu trabalho em vídeos curtos sem mostrar o rosto e testar, com o seu público, qual começo segura mais a atenção. Para isso, você recebe:

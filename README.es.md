@@ -18,6 +18,14 @@ Los archivos del kit están en portugués; este README es la traducción al espa
 
 Para quien necesita promocionar un trabajo y se bloquea al momento de encender la cámara: dueños de pequeños negocios, profesionales independientes, artesanos, freelancers, creadores que prefieren quedarse detrás de cámaras. No necesitas saber editar video ni programar. Para el script, basta una computadora con Python 3.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Con tu voz, tus manos o la pantalla, puedes hacer todo sin pagar. El gasto aparece si usas avatar o voz con IA: algunas herramientas tienen prueba gratis limitada, y el uso frecuente pide suscripción. Revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Opcional: pegas el pedido listo en tu IA y ella escribe las 3 aperturas, los 3 medios y los 3 finales. Esto gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Combinar los textos en 27 guiones, armar los 27 videos y comparar los resultados. Corre en tu computadora con Python 3 y ffmpeg, sin gastar IA.
+- **🔌 Servicio externo:** El kit no llama a ninguna API. Las herramientas de avatar y voz son opcionales, las usas tú en el sitio de cada una, y pueden cobrar suscripción o créditos.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a dar a conocer tu trabajo en videos cortos sin mostrar la cara y a probar, con tu público, qué inicio retiene más la atención.

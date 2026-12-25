@@ -18,6 +18,14 @@ The kit files are in Portuguese; this README is the English translation.
 
 For anyone who needs to promote their work and freezes when it's time to turn on the camera: small business owners, independent professionals, artisans, freelancers, creators who prefer to stay behind the camera. You don't need to know how to edit video or code. For the script, all you need is a computer with Python 3.
 
+## How much it costs
+
+The guide and the kit are free. With your voice, your hands or your screen, you can do everything without paying. The cost comes in if you use an AI avatar or voice: some tools have a limited free trial, and frequent use requires a subscription. Check the price on the official site.
+
+- **🧠 AI:** Optional: you paste the ready-made prompt into your AI and it writes the 3 openings, the 3 middles and the 3 endings. This uses up your plan's limit.
+- **⚙️ Software, no AI:** Combining the texts into 27 scripts, assembling the 27 videos and comparing the results. It runs on your computer with Python 3 and ffmpeg, without using any AI.
+- **🔌 External service:** The kit doesn't call any API. Avatar and voice tools are optional, used by you on their sites, and may charge a subscription or credits.
+
 ## What's in the kit
 
 This kit helps you promote your work in short videos without showing your face and test, with your own audience, which opening holds attention best.
